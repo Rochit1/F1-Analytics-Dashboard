@@ -1,23 +1,23 @@
 Round,Abbreviation,FullName,TeamName,QualifyingIsEstimated,PredictedPosition,PredictedRank
-19,ANT,Andrea Kimi Antonelli,Mercedes,True,4.413832046701096,1
-19,RUS,George Russell,Mercedes,True,5.5995355463092595,2
-19,HAM,Lewis Hamilton,Ferrari,True,6.579570410140655,3
-19,LEC,Charles Leclerc,Ferrari,True,6.920117301302043,4
-19,PIA,Oscar Piastri,McLaren,True,7.340976581235556,5
-19,NOR,Lando Norris,McLaren,True,7.429123718163637,6
-19,HAD,Isack Hadjar,Red Bull,True,8.530296498755314,7
-19,VER,Max Verstappen,Red Bull,True,8.537511340898991,8
-19,LAW,Liam Lawson,RB F1 Team,True,10.652072216583173,9
-19,GAS,Pierre Gasly,Alpine F1 Team,True,10.726632129302862,10
-19,LIN,Arvid Lindblad,RB F1 Team,True,10.828179514087784,11
-19,HUL,Nico Hülkenberg,Audi,True,10.979454719972955,12
-19,BOR,Gabriel Bortoleto,Audi,True,13.537394737158076,13
-19,COL,Franco Colapinto,Alpine F1 Team,True,14.018049299365039,14
-19,BEA,Oliver Bearman,Haas F1 Team,True,15.286339150714888,15
-19,SAI,Carlos Sainz,Williams,True,15.793631439509733,16
-19,ALB,Alexander Albon,Williams,True,15.934303210227958,17
-19,PER,Sergio Pérez,Cadillac F1 Team,True,16.038429912401494,18
-19,BOT,Valtteri Bottas,Cadillac F1 Team,True,16.32726643670994,19
-19,OCO,Esteban Ocon,Haas F1 Team,True,16.329745855683115,20
-19,ALO,Fernando Alonso,Aston Martin,True,18.653455690947904,21
-19,STR,Lance Stroll,Aston Martin,True,20.373836226866217,22
+19,HAM,Lewis Hamilton,Ferrari,False,2.657839580137392,1
+19,RUS,George Russell,Mercedes,False,3.160582540197203,2
+19,ANT,Andrea Kimi Antonelli,Mercedes,False,4.603970009382536,3
+19,LEC,Charles Leclerc,Ferrari,False,7.427488800523893,4
+19,NOR,Lando Norris,McLaren,False,7.997667975882397,5
+19,HAD,Isack Hadjar,Red Bull,False,8.416157635673173,6
+19,VER,Max Verstappen,Red Bull,False,8.486765587469414,7
+19,LIN,Arvid Lindblad,RB F1 Team,False,9.617442313350532,8
+19,PIA,Oscar Piastri,McLaren,False,9.741110452356283,9
+19,HUL,Nico Hülkenberg,Audi,False,10.23206862364379,10
+19,GAS,Pierre Gasly,Alpine F1 Team,False,10.740906285919973,11
+19,LAW,Liam Lawson,RB F1 Team,False,11.237135207838248,12
+19,COL,Franco Colapinto,Alpine F1 Team,False,12.02350396611159,13
+19,OCO,Esteban Ocon,Haas F1 Team,False,13.464059145516327,14
+19,BOR,Gabriel Bortoleto,Audi,False,13.537394737158076,15
+19,BEA,Oliver Bearman,Haas F1 Team,False,13.926197497540096,16
+19,ALB,Alexander Albon,Williams,False,15.713694198135576,17
+19,SAI,Carlos Sainz,Williams,False,15.783512391890687,18
+19,PER,Sergio Pérez,Cadillac F1 Team,False,16.05284657906816,19
+19,BOT,Valtteri Bottas,Cadillac F1 Team,False,16.22875645594996,20
+19,ALO,Fernando Alonso,Aston Martin,False,16.274400559393044,21
+19,STR,Lance Stroll,Aston Martin,False,19.917623735653724,22
