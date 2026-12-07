@@ -903,3 +903,39 @@ Round,EventName,Driver,LapNumber,Stint,Compound,PitInTime,PitOutTime
 22,Qatar Grand Prix,GAS,41.0,2.0,HARD,0 days 01:06:18.029000,0 days 01:06:47.408000
 22,Qatar Grand Prix,COL,46.0,2.0,HARD,0 days 01:13:35.771000,0 days 01:14:04.401000
 22,Qatar Grand Prix,PER,45.0,2.0,HARD,0 days 01:13:48.566000,0 days 01:14:19.515000
+23,Abu Dhabi Grand Prix,VER,14.0,1.0,SOFT,0 days 00:25:09.786000,0 days 00:25:31.250000
+23,Abu Dhabi Grand Prix,COL,14.0,1.0,MEDIUM,0 days 00:25:51.059000,0 days 00:26:13.121000
+23,Abu Dhabi Grand Prix,ANT,15.0,1.0,SOFT,0 days 00:26:38.674000,0 days 00:27:01.560000
+23,Abu Dhabi Grand Prix,HAD,15.0,1.0,SOFT,0 days 00:26:42.495000,0 days 00:27:04.627000
+23,Abu Dhabi Grand Prix,BOR,15.0,1.0,SOFT,0 days 00:27:08.394000,0 days 00:27:30.596000
+23,Abu Dhabi Grand Prix,ALB,15.0,1.0,MEDIUM,0 days 00:27:20.978000,0 days 00:27:41.961000
+23,Abu Dhabi Grand Prix,ALO,15.0,1.0,SOFT,0 days 00:27:23.314000,0 days 00:27:44.949000
+23,Abu Dhabi Grand Prix,HAM,16.0,1.0,SOFT,0 days 00:28:17.672000,0 days 00:28:39.069000
+23,Abu Dhabi Grand Prix,GAS,16.0,1.0,SOFT,0 days 00:28:38.514000,0 days 00:29:06.484000
+23,Abu Dhabi Grand Prix,PER,16.0,1.0,MEDIUM,0 days 00:29:23.979000,0 days 00:29:46.272000
+23,Abu Dhabi Grand Prix,SAI,18.0,1.0,SOFT,0 days 00:31:52.239000,0 days 00:32:16.037000
+23,Abu Dhabi Grand Prix,RUS,19.0,1.0,SOFT,0 days 00:32:41.809000,0 days 00:33:02.944000
+23,Abu Dhabi Grand Prix,HUL,20.0,1.0,SOFT,0 days 00:34:46.315999999,0 days 00:35:07.928999999
+23,Abu Dhabi Grand Prix,LEC,21.0,1.0,SOFT,0 days 00:35:56.976999999,0 days 00:36:18.943999999
+23,Abu Dhabi Grand Prix,BEA,21.0,1.0,SOFT,0 days 00:36:15.943000,0 days 00:36:39.249000
+23,Abu Dhabi Grand Prix,LAW,22.0,2.0,MEDIUM,0 days 00:37:49.711000,0 days 00:38:11.336000
+23,Abu Dhabi Grand Prix,STR,23.0,1.0,SOFT,0 days 00:39:48.449000,0 days 00:40:15.743000
+23,Abu Dhabi Grand Prix,CAM,24.0,1.0,SOFT,0 days 00:41:15.250000,0 days 00:41:37.566000
+23,Abu Dhabi Grand Prix,BOR,30.0,2.0,MEDIUM,0 days 00:50:18.358000,0 days 00:50:41.066000
+23,Abu Dhabi Grand Prix,NOR,31.0,1.0,SOFT,0 days 00:50:51.624000,0 days 00:51:12.786000
+23,Abu Dhabi Grand Prix,ANT,31.0,2.0,MEDIUM,0 days 00:50:52.982000,0 days 00:51:14.248000
+23,Abu Dhabi Grand Prix,RUS,32.0,2.0,MEDIUM,0 days 00:52:27.451000,0 days 00:52:49.873000
+23,Abu Dhabi Grand Prix,PIA,34.0,1.0,SOFT,0 days 00:55:17.561000,0 days 00:55:38.826000
+23,Abu Dhabi Grand Prix,VER,34.0,2.0,MEDIUM,0 days 00:55:27.919000,0 days 00:55:49.803000
+23,Abu Dhabi Grand Prix,COL,34.0,2.0,HARD,0 days 00:56:27.899000,0 days 00:56:50.199000
+23,Abu Dhabi Grand Prix,SAI,34.0,2.0,MEDIUM,0 days 00:56:30.701000,0 days 00:56:52.089000
+23,Abu Dhabi Grand Prix,HAD,35.0,2.0,MEDIUM,0 days 00:57:10.166000,0 days 00:57:32.134000
+23,Abu Dhabi Grand Prix,HAM,36.0,2.0,MEDIUM,0 days 00:58:34.579000,0 days 00:58:56.188000
+23,Abu Dhabi Grand Prix,STR,36.0,2.0,MEDIUM,0 days 00:59:55.855000,0 days 01:00:20.633000
+23,Abu Dhabi Grand Prix,ALO,37.0,2.0,MEDIUM,0 days 01:01:20.231000,0 days 01:01:41.670000
+23,Abu Dhabi Grand Prix,LEC,38.0,2.0,MEDIUM,0 days 01:01:51.968000,0 days 01:02:13.319000
+23,Abu Dhabi Grand Prix,PER,37.0,2.0,SOFT,0 days 01:02:26.955000,0 days 01:02:49.019000
+23,Abu Dhabi Grand Prix,BEA,38.0,2.0,MEDIUM,0 days 01:02:46.968000,0 days 01:03:09.018000
+23,Abu Dhabi Grand Prix,HUL,38.0,2.0,MEDIUM,0 days 01:02:47.900000,0 days 01:03:09.564000
+23,Abu Dhabi Grand Prix,CAM,41.0,2.0,MEDIUM,0 days 01:07:44.686000,0 days 01:08:06.731000
+23,Abu Dhabi Grand Prix,ALB,42.0,2.0,SOFT,0 days 01:09:11.600999999,0 days 01:09:39.780999999
